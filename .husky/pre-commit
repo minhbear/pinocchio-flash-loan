@@ -1,0 +1,8 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "🦀 format rust code...."
+cargo +nightly fmt
+
+echo "📦 Add all changes"
+git add .
